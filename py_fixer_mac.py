@@ -29,3 +29,7 @@ echo "source $SHELL_CONFIG"
 echo "\nChecking current versions..."
 python3 --version
 pip3 --version
+
+#Run 34 and 25
+#./fix_python_path.sh
+#source ~/.zshrc
